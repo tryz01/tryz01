@@ -28,7 +28,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=E6EDF3&center=true&vCenter=true&width=220&height=28&lines=TECH+STACK" />
     <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=2D2D2D&center=true&vCenter=true&width=220&height=28&lines=TECH+STACK" alt="Tech Stack" />
   </picture>
-  <hr>
+ 
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/CSS3-2D2D2D?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-2D2D2D?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 </p>
-
+<hr>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/pixelarticons/folder.svg?color=%23E6EDF3" />
@@ -46,9 +46,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=E6EDF3&center=true&vCenter=true&width=185&height=28&lines=PROJECTS" />
     <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=2D2D2D&center=true&vCenter=true&width=185&height=28&lines=PROJECTS" alt="Projects" />
   </picture>
-  <hr>
+  
 </p>
-
+<hr>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/pixelarticons/trophy.svg?color=%23E6EDF3" />
@@ -58,7 +58,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=E6EDF3&center=true&vCenter=true&width=260&height=28&lines=ACHIEVEMENTS" />
     <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=2D2D2D&center=true&vCenter=true&width=260&height=28&lines=ACHIEVEMENTS" alt="Achievements" />
   </picture>
-  <hr>
+ 
 </p>
 <p align="center">
   <picture>
@@ -66,7 +66,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=1&pause=999999&color=2D2D2D&center=true&vCenter=true&width=640&height=18&lines=Super+AI+Engineer+Season+6+-+Foundation+Ai+(Theory)" alt="Achievement 1" />
   </picture>
 </p>
-
+<hr>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/pixelarticons/script-text.svg?color=%23E6EDF3" />
@@ -76,7 +76,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=E6EDF3&center=true&vCenter=true&width=250&height=28&lines=CONTACT+ME" />
     <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=2D2D2D&center=true&vCenter=true&width=250&height=28&lines=CONTACT+ME" alt="Contact" />
   </picture>
-  <hr>
+  
 </p>
 
 <p align="center">
